@@ -1,0 +1,7 @@
+HTTP_PROTOCOL=http
+SERVER=192.168.1.25
+PORT=7788
+MONGO_URI='mongodb://admin:admin@mongo:27017/openai?authSource=admin'
+JWT_SECRET=VwfziB6TfzNA5ufIkaeb8cSRuwxj8uJR
+ENC_SECRET=BWPOQ4N3lMf2iDtnCVqr0MNtCGUU6rNe
+REDIS_URL=redis://localhost:6379
